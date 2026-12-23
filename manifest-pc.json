@@ -1,8 +1,8 @@
 {
-  "version": "1.1.1",
-  "file": "pkg-ae6d21090c88.enc",
-  "sha256": "6d914cee3f7583ccfb1bddc881318f999ec6aaa5ae633f64bfbe2b86a36b7dd6",
-  "signature": "nA3zh5T2o6/QCDm01ibDjfazzZg5fum/IxOJXbG1bnk8MsYDQ42kLz17O+8KkeDENrBInfydI7tf4Xvpd389AA==",
-  "size": 3176983,
-  "notes": "修正合併成一部失敗：各集畫面比例不一致時統一參數再串接，奇數尺寸與無音軌集也處理；錯誤訊息改白話說明。"
+  "version": "1.1.3",
+  "file": "pkg-93747eb482ea.enc",
+  "sha256": "f9117fc958a2219b7272ec1e71f72e2a8d362e46aaa0643929d16bcdeeb998a6",
+  "signature": "i8TOy80nyLWZbeBc9m6JSJk/GFMOMsKdcOnseluLb7mUTYylxK1Lr0BPHuELboPJiO/GU69xL4MUwTrfLcOkAA==",
+  "size": 3196290,
+  "notes": "修正寫入 NAS 大小不一致（多 128KB）：改定位寫入、續傳校驗、寫完截斷驗證才改名；合併失敗重試直接重寫 NAS 不重新合併。"
 }
