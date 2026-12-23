@@ -1,0 +1,8 @@
+{
+  "version": "1.1.0",
+  "file": "pkg-9c475aa67161.enc",
+  "sha256": "e4f3d9089330141653a7294d636c072813237256476d3ae3d1bfbdca370c46a6",
+  "signature": "u2D7uUdqQTo3Jlvfm8w1VuWKWFLqUAGccvpQyPY7cy3JCClBg61DtxpMa7dTLEJD2zIG5eOg6J4vYlCp5xCdDw==",
+  "size": 3177033,
+  "notes": "新增線上更新：之後新版在設定頁按「檢查更新」→「立即更新」即可，NAS 設定、配對碼與任務紀錄都保留。"
+}
