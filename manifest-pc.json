@@ -1,8 +1,8 @@
 {
-  "version": "1.1.3",
-  "file": "pkg-93747eb482ea.enc",
-  "sha256": "f9117fc958a2219b7272ec1e71f72e2a8d362e46aaa0643929d16bcdeeb998a6",
-  "signature": "i8TOy80nyLWZbeBc9m6JSJk/GFMOMsKdcOnseluLb7mUTYylxK1Lr0BPHuELboPJiO/GU69xL4MUwTrfLcOkAA==",
-  "size": 3196290,
-  "notes": "修正寫入 NAS 大小不一致（多 128KB）：改定位寫入、續傳校驗、寫完截斷驗證才改名；合併失敗重試直接重寫 NAS 不重新合併。"
+  "version": "1.1.4",
+  "file": "pkg-f330590c96a1.enc",
+  "sha256": "b80d07f21b43bb51b3144adec753c87bd1a8777c1885f7b20b86af28e812eafe",
+  "signature": "68TXevA68Ru8iW7M6qedqqKdBk8+lKR1zBN+hBdAY6XuqkHdfyWSpvE76+BpmOFHDaPAki0orEC2mZ5Zfpl0Aw==",
+  "size": 3211748,
+  "notes": "合併成品內容雜湊驗證與完整解碼檢查，壞檔不標完成、自動整檔重寫"
 }

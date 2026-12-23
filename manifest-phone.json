@@ -1,8 +1,8 @@
 {
-  "version": "1.5.1",
-  "file": "pkg-357fecd29796.enc",
-  "sha256": "9e46f85ae77afc36b625a2b535af927955321cefc517311afe316bde529d3321",
-  "signature": "9SrKFUDMIrU98XjIb1fHSBEQDyFeNaImOgKCsr46mRIMLhEUAQPmtOLMlhZH37XwwQkj2OPMZKp8z6SP3pyqCw==",
+  "version": "1.5.2",
+  "file": "pkg-158cafffc29b.enc",
+  "sha256": "f139b76b748d1aa154476e1484ac48b44c81e7b09cfc4d0a4228d6818febfb9a",
+  "signature": "rY2GZgN6XKxAom0zI7Byg1JbGG46DRM7f6EkHFwum7CCHDPDQy/uIu4rPrAXHviU2TRlBbgeydFn9gfNOzlhCQ==",
   "size": 10766551,
-  "notes": "修正合併成一部失敗：各集畫面比例不一致時統一參數再串接，奇數尺寸與無音軌集也處理；錯誤訊息改白話說明。"
+  "notes": "修合併完成後誤報缺集：成品內容待驗證不假裝完成"
 }
