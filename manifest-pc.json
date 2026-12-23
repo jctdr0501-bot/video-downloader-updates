@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "file": "pkg-9c475aa67161.enc",
-  "sha256": "e4f3d9089330141653a7294d636c072813237256476d3ae3d1bfbdca370c46a6",
-  "signature": "u2D7uUdqQTo3Jlvfm8w1VuWKWFLqUAGccvpQyPY7cy3JCClBg61DtxpMa7dTLEJD2zIG5eOg6J4vYlCp5xCdDw==",
-  "size": 3177033,
-  "notes": "新增線上更新：之後新版在設定頁按「檢查更新」→「立即更新」即可，NAS 設定、配對碼與任務紀錄都保留。"
+  "version": "1.1.1",
+  "file": "pkg-ae6d21090c88.enc",
+  "sha256": "6d914cee3f7583ccfb1bddc881318f999ec6aaa5ae633f64bfbe2b86a36b7dd6",
+  "signature": "nA3zh5T2o6/QCDm01ibDjfazzZg5fum/IxOJXbG1bnk8MsYDQ42kLz17O+8KkeDENrBInfydI7tf4Xvpd389AA==",
+  "size": 3176983,
+  "notes": "修正合併成一部失敗：各集畫面比例不一致時統一參數再串接，奇數尺寸與無音軌集也處理；錯誤訊息改白話說明。"
 }

@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
-  "file": "pkg-10547bd2bbf6.enc",
-  "sha256": "a35d71865d7e6a20c8c13a3c7a5c429d05906729025eb23c89d8f1ae8a420462",
-  "signature": "NiMN+vybvw7nZi8KP5rv4XvLNgNsT3l+p1tGUHRuVUh9+xKL+9FGAB9Og6FyKTMz4ZLP/UVRcC7XSVYdpZ86Bw==",
-  "size": 10762455,
-  "notes": "新增線上更新：開啟 App 自動檢查、設定頁檢查更新，下載驗證後覆蓋安裝，設定書籤分頁保留"
+  "version": "1.5.1",
+  "file": "pkg-357fecd29796.enc",
+  "sha256": "9e46f85ae77afc36b625a2b535af927955321cefc517311afe316bde529d3321",
+  "signature": "9SrKFUDMIrU98XjIb1fHSBEQDyFeNaImOgKCsr46mRIMLhEUAQPmtOLMlhZH37XwwQkj2OPMZKp8z6SP3pyqCw==",
+  "size": 10766551,
+  "notes": "修正合併成一部失敗：各集畫面比例不一致時統一參數再串接，奇數尺寸與無音軌集也處理；錯誤訊息改白話說明。"
 }
