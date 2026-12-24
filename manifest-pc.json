@@ -1,8 +1,8 @@
 {
-  "version": "1.3.0",
-  "file": "pkg-000eb8e484d0.enc",
-  "sha256": "93cea58cc6151efcf69d8a9f8c89e19b31030f446b96873e9b83367c6adc01fc",
-  "signature": "6d+DzjNUxUCTcZ8NYeMMbPLJ/z9gGg4//7VDp+1kXBFSusr2cV3UmvlDE15C1J2H3+3lrDsbIhUoTwNFDrRJAQ==",
-  "size": 5967334,
-  "notes": "系統匣小圖示（閒置/下載中/錯誤三態）＋右鍵狀態選單、自啟動開關、檢查更新；程式安裝版固定路徑、登入自啟動不跳視窗；桌面/開始選單捷徑正式圖示，更新後既有捷徑自動變新圖"
+  "version": "1.3.1",
+  "file": "pkg-082942b47cd0.enc",
+  "sha256": "01f4e3b365df394d8b70265be64cbe0cf3d25e1b958cab3607777e606f6185e9",
+  "signature": "mX7jf+1RXd9d0pVS53w5mP4qqmFBsU3O9SRns+RjxVx8lfvruWZei0sWvBO5DN9CDXizT9gMrsFUEb+UNel5BQ==",
+  "size": 5967609,
+  "notes": "修正版：內容同含正式圖示的 v1.3.0（系統匣圖示與狀態選單、正式 App 圖示、既有捷徑自動刷新圖示、開機自動啟動開關），因第一版 v1.3.0 無圖示且同版號重產不會觸發更新，改版號 v1.3.1 重新發布；已是 v1.3.0 按檢查更新即可升版，桌面捷徑自動變正式圖示"
 }
