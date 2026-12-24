@@ -1,8 +1,8 @@
 {
-  "version": "1.1.5",
-  "file": "pkg-633e76bc22c4.enc",
-  "sha256": "0c3296a9b54b10e5d22d9d7182b03d68dfdb944d367aebe988d67813cb247aed",
-  "signature": "OEF2c3TR+jVUCkXZ0mdXisJMwGdYp9TMCgi6NsoIYH34o/fjbsC6ptiw+BEzrsfTP5nM5ewfyzXikaTJtdXxCA==",
-  "size": 3216074,
-  "notes": "進度回報：寫入 NAS 與讀回驗證逐段回報已處理/總大小，整體進度下載0-70合併70-85寫入85-95驗證95-99不歸零"
+  "version": "1.1.6",
+  "file": "pkg-3f70c0a2e659.enc",
+  "sha256": "1599a1e48b57419a859630b8081cbd498b39ff18bc138a947f025ec42c3dc85b",
+  "signature": "5z7xoXxTPJ2h+ut7+SvYrFBuFBnmp3UX/mYdZNPuZ+1DnRXjO2GQEZDbkIzHuIkFPqlQZu2hRFwAabNUKoyRBg==",
+  "size": 3215333,
+  "notes": "修線上更新下載卡住：20秒沒進度自動重試、換版重啟頁面自動刷新不假卡"
 }
