@@ -1,8 +1,8 @@
 {
-  "version": "1.5.2",
-  "file": "pkg-158cafffc29b.enc",
-  "sha256": "f139b76b748d1aa154476e1484ac48b44c81e7b09cfc4d0a4228d6818febfb9a",
-  "signature": "rY2GZgN6XKxAom0zI7Byg1JbGG46DRM7f6EkHFwum7CCHDPDQy/uIu4rPrAXHviU2TRlBbgeydFn9gfNOzlhCQ==",
-  "size": 10766551,
-  "notes": "修合併完成後誤報缺集：成品內容待驗證不假裝完成"
+  "version": "1.6.0",
+  "file": "pkg-ea9743e1c7bd.enc",
+  "sha256": "9e32641fb65ef49ddf2816ebaa769948577c407594cc4bd53b2fcd1f530a9179",
+  "signature": "WMEFvZcoDUyQekhWl2l8MHvARjSo1bxRK9ly3bpRN1pEH4MTIdeoNqCfI6dv9Nl/8jl/wQAaxfaGEWrvSi+lDw==",
+  "size": 10787031,
+  "notes": "分頁縮圖格、功能鍵顯眼化與新icon、修網頁空白當掉、上一頁改系統手勢網址欄加寬"
 }
