@@ -1,8 +1,8 @@
 {
-  "version": "1.6.0",
-  "file": "pkg-ea9743e1c7bd.enc",
-  "sha256": "9e32641fb65ef49ddf2816ebaa769948577c407594cc4bd53b2fcd1f530a9179",
-  "signature": "WMEFvZcoDUyQekhWl2l8MHvARjSo1bxRK9ly3bpRN1pEH4MTIdeoNqCfI6dv9Nl/8jl/wQAaxfaGEWrvSi+lDw==",
+  "version": "1.6.1",
+  "file": "pkg-d33a0b4424a3.enc",
+  "sha256": "2e6cc7aee84dddb24d92a4cb7e04e51bdce839dc4cf4dc8dfc26f8326922b442",
+  "signature": "YSdEu2wlQSJX4s95UiuGicYFEQ9YiOWKOTG/JRp75F2KjomvtYve6U8MjFMlvL2lFiRBXkxqtVWyHlK1lUhNAg==",
   "size": 10787031,
-  "notes": "分頁縮圖格、功能鍵顯眼化與新icon、修網頁空白當掉、上一頁改系統手勢網址欄加寬"
+  "notes": "修分頁縮圖格右欄被切；下載進度階段切換不再歸零（寫入/驗證顯示已處理/總大小與整體百分比）"
 }

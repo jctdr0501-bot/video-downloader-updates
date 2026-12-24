@@ -1,8 +1,8 @@
 {
-  "version": "1.1.4",
-  "file": "pkg-f330590c96a1.enc",
-  "sha256": "b80d07f21b43bb51b3144adec753c87bd1a8777c1885f7b20b86af28e812eafe",
-  "signature": "68TXevA68Ru8iW7M6qedqqKdBk8+lKR1zBN+hBdAY6XuqkHdfyWSpvE76+BpmOFHDaPAki0orEC2mZ5Zfpl0Aw==",
-  "size": 3211748,
-  "notes": "合併成品內容雜湊驗證與完整解碼檢查，壞檔不標完成、自動整檔重寫"
+  "version": "1.1.5",
+  "file": "pkg-633e76bc22c4.enc",
+  "sha256": "0c3296a9b54b10e5d22d9d7182b03d68dfdb944d367aebe988d67813cb247aed",
+  "signature": "OEF2c3TR+jVUCkXZ0mdXisJMwGdYp9TMCgi6NsoIYH34o/fjbsC6ptiw+BEzrsfTP5nM5ewfyzXikaTJtdXxCA==",
+  "size": 3216074,
+  "notes": "進度回報：寫入 NAS 與讀回驗證逐段回報已處理/總大小，整體進度下載0-70合併70-85寫入85-95驗證95-99不歸零"
 }
